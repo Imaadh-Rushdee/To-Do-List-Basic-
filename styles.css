@@ -10,33 +10,36 @@ h1{
 }
 #newTask{
     width: 350px;
-    height: 30px;
+    height: 35px;
     border-radius: 10px;
     padding-left: 10px;
     border-color: brown;
-    border-width: 5px;
+    border-width: 3px;
     padding-right: 10px;
     border-style: solid;
     margin-right: 10px;
+    outline: none;
+    transition: 1s;
 
 }
 #dateTime{
     width: 200px;
-    height: 30px;
+    height: 35px;
     border-radius: 10px;
     padding-left: 10px;
     border-color: brown;
-    border-width: 5px;
+    border-width: 3px;
     border-style: solid;
     padding-right: 10px;
     margin-right: 10px;
-
+    transition: 1s;
+    outline: none;
 }
 button{
     width: 150px;
     height: 40px;
     border-radius: 10px;
-    border-width: 5px;
+    border-width: 3px;
     border-style: solid;
     margin: 5px;
     background-color: antiquewhite;
@@ -52,16 +55,14 @@ button{
     border-color: brown;
 
 }
-
 table {
     margin: 20px auto;          
     width: 900px;              
     table-layout: fixed;         
     font-family: sans-serif;     
     border-spacing: 0;          
-    border: 2px solid brown;    
-    border-radius: 10px;       
-    overflow: hidden;           
+    border-top: 3px solid brown;    
+    color: brown;   
 }
 
 th, td {
@@ -69,16 +70,20 @@ th, td {
     text-align: center;
 }
 
-
-/* Header row styling */
 th {
     background-color: #d5b9a8;
     font-weight: bold;
+    border-bottom: 3px solid brown;    
+    color: brown;
 }
 
-/* Optional: hover effect for rows */
+tr{
+    border-bottom: 3px solid brown;    
+    color: brown;
+}
+
 tr:hover {
-    background-color: #ccccc9; /* light yellow hover */
+    background-color: #ccccc9; 
 }
 
 
@@ -86,7 +91,7 @@ tbody tr:nth-child(even) {
   background-color: #fafafa;
 }
 tbody tr:nth-child(odd) {
-  background-color: #c0bebe;
+  background-color: #d8d7d7;
 }
 
 .rubik-spray-paint-regular {
@@ -102,5 +107,21 @@ tbody tr:nth-child(odd) {
 }
 #emptyRow{
     text-align:center; 
-    color:rgb(0, 0, 0);
+}
+
+#newTask:hover{
+    border-color: rgb(247, 198, 53);
+    transition: 1s;
+}
+
+#newTask:focus{
+    border-color: bisque;
+}
+#dateTime:hover{
+    border-color: rgb(247, 198, 53);
+    transition: 1s;
+}
+
+#dateTime:focus{
+    border-color: bisque;
 }
