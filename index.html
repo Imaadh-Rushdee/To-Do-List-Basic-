@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>To Do List</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Joti+One&family=Rubik+Spray+Paint&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <h1>My To Do List</h1>
+    <input type="text" id="newTask" placeholder="Enter a new task" />
+    <input type="datetime-local" id="dateTime" />
+    <button id="addTask">Add New Task</button>
+    <button id="clearText">Clear Text</button>
+    <table id="taskTable">
+        <thead>
+            <tr>
+                <th>Tasks</th>
+                <th>Date & Time</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskTableBody">
+            <tr id="emptyRow">
+                <td colspan="3">No tasks available</td>
+            </tr>
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+
+</html>

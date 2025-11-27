@@ -1,0 +1,106 @@
+body{
+    text-align: center;
+    padding: 5px;
+    background-image: url('/bg.png');
+}
+h1{
+    font-size: 50px;
+    font-family: "Joti One", serif;
+    color: brown;
+}
+#newTask{
+    width: 350px;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border-color: brown;
+    border-width: 5px;
+    padding-right: 10px;
+    border-style: solid;
+    margin-right: 10px;
+
+}
+#dateTime{
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 10px;
+    border-color: brown;
+    border-width: 5px;
+    border-style: solid;
+    padding-right: 10px;
+    margin-right: 10px;
+
+}
+button{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    border-width: 5px;
+    border-style: solid;
+    margin: 5px;
+    background-color: antiquewhite;
+}
+#addTask{
+    border-color: brown;
+}
+#clearText{
+    border-color: brown;
+
+}
+.deleteButton{
+    border-color: brown;
+
+}
+
+table {
+    margin: 20px auto;          
+    width: 900px;              
+    table-layout: fixed;         
+    font-family: sans-serif;     
+    border-spacing: 0;          
+    border: 2px solid brown;    
+    border-radius: 10px;       
+    overflow: hidden;           
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+
+/* Header row styling */
+th {
+    background-color: #d5b9a8;
+    font-weight: bold;
+}
+
+/* Optional: hover effect for rows */
+tr:hover {
+    background-color: #ccccc9; /* light yellow hover */
+}
+
+
+tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+tbody tr:nth-child(odd) {
+  background-color: #c0bebe;
+}
+
+.rubik-spray-paint-regular {
+  font-family: "Rubik Spray Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.joti-one-regular {
+  font-family: "Joti One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#emptyRow{
+    text-align:center; 
+    color:rgb(0, 0, 0);
+}
